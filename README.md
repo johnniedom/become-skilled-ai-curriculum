@@ -1,0 +1,55 @@
+# BECOME SKILLED: Basic AI Skills for Beginners
+
+The curriculum for the Basic AI Skills track of **BECOME SKILLED**, a training programme run by **JCI Nigeria, Nnamdi Azikiwe University, Awka** (the collegiate chapter of Junior Chamber International) through its **Directorate of Skills and Development**.
+
+Delivered April 2026, nightly on Google Meet, under the theme *"Equip Yourself: Digital Skills, Social Tools and AI for Beginners."*
+
+I wrote this curriculum. I am a member of the directorate that ran the programme, and I built the registration system both of its tracks ran on.
+
+## Why this repository exists
+
+BECOME SKILLED drew 123 registrations from more than eight faculties and left almost nothing behind. The curriculum lived in flyers, a Meet link and a WhatsApp group. This repository is where the teaching material goes so the next person running a programme like it does not start from an empty page.
+
+It is free to reuse and adapt with attribution.
+
+## Who it was built for
+
+Registration data, in aggregate:
+
+- **123 registrations** across **8 or more faculties**, the largest groups being Management Sciences (27.6%), Engineering (21.1%), Law (17.1%) and Social Sciences (17.1%), with Agriculture, Arts, Environmental Sciences and Basic Medical Sciences also represented
+- **86.2% were not members** of the organisation running it
+- **30.9%** chose this AI track over the Digital and Social Skills track
+
+So: mostly beginners, mostly from non-technical faculties, mostly strangers to the chapter.
+
+## The constraints that shaped it
+
+These were not preferences. They were the actual conditions.
+
+- **Every tool must be free or have a genuinely usable free tier.** Each tool below is annotated. A curriculum that asks a student to start a paid subscription is a curriculum they abandon on day two.
+- **One hour a night.** No day can depend on homework carrying over.
+- **No day is a lecture.** Every day ends with something the participant has built and can show. The deliverable is stated up front.
+- **Assume no prior background.** Not in design, not in code, not in video.
+
+## The five days
+
+1. [AI Design: From Prompt to Pixel](day-1-ai-design.md). UI and UX design using AI tools.
+2. [Vibe Coding: Describe It, Build It](day-2-vibe-coding.md). AI assisted software development.
+3. [Video Generation: Text and Image to Motion](day-3-video-generation.md). AI video creation and editing.
+4. [Automation and Workflow: AI That Works for You](day-4-automation-workflow.md). Workflow automation with AI integration.
+5. [Capstone: Integration Project and Showcase](day-5-capstone.md). Combining the four skills into one project.
+
+## Credits
+
+From the programme's published materials:
+
+- **Local Organisation President and host:** Francisca Okechukwu
+- **Convener, Director of Skills and Development:** Mary-Jane O. Ejebughaobi
+- **Trainers:** Hycient Igweze (Software Engineer, Whiteshield Group), Abdullah Musa (AI Automation Engineer), Chinonso Augustine Odum (Founder, Tinsites Web Solutions), Victory Chisom Ike (Digital Marketer and Public Speaker)
+- **Closing ceremony speakers:** JCIN Amb. Uti Inyang (EVP South South and South East, JCI Nigeria) and Prof Ikechukwu Umeh (Staff Adviser, JCIN UNIZIK)
+
+Curriculum design for this track by **Johnnie Modebe**, Directorate of Skills and Development.
+
+## Reusing this
+
+Take it, change it, run it. If you do, an attribution link back is appreciated. Tool free tiers change constantly, so verify each one before you teach it.
