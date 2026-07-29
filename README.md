@@ -4,6 +4,8 @@ The curriculum for the Basic AI Skills track of **BECOME SKILLED**, a training p
 
 Delivered April 2026, nightly on Google Meet, under the theme *"Equip Yourself: Digital Skills, Social Tools and AI for Beginners."*
 
+![BECOME SKILLED programme flyer](images/become-skilled-flyer.jpg)
+
 I wrote this curriculum. I am a member of the directorate that ran the programme, and I built the registration system both of its tracks ran on.
 
 ## Why this repository exists
@@ -38,6 +40,16 @@ These were not preferences. They were the actual conditions.
 3. [Video Generation: Text and Image to Motion](day-3-video-generation.md). AI video creation and editing.
 4. [Automation and Workflow: AI That Works for You](day-4-automation-workflow.md). Workflow automation with AI integration.
 5. [Capstone: Integration Project and Showcase](day-5-capstone.md). Combining the four skills into one project.
+
+## The programme
+
+Rather than teach everything in house, the directorate brought in four external trainers. The closing ceremony was addressed by JCI Nigeria's Executive Vice President for the South South and South East, and by the chapter's staff adviser.
+
+| | |
+|---|---|
+| ![Closing ceremony](images/closing-ceremony.jpg) | ![Hycient Igweze](images/trainer-hycient-igweze.jpg) |
+| ![Abdullah Musa](images/trainer-abdullah-musa.jpg) | ![Chinonso Augustine Odum](images/trainer-chinonso-odum.jpg) |
+| ![Victory Chisom Ike](images/trainer-victory-ike.jpg) | |
 
 ## Credits
 
