@@ -24,6 +24,24 @@ Registration data, in aggregate:
 
 So: mostly beginners, mostly from non-technical faculties, mostly strangers to the chapter.
 
+These come from the registration form I built for the programme. Aggregate figures only, no individual responses.
+
+**86.2% of registrants had no prior connection to the organisation running it.**
+
+![Are you a JCIN member](images/data-jci-membership.jpg)
+
+**More than eight faculties, and Management Sciences outnumbered Engineering.** This is the finding the curriculum was written around.
+
+![Faculty breakdown](images/data-faculty.jpg)
+
+**Roughly a third chose the AI track over the digital and social skills track.**
+
+![Track choice](images/data-track-choice.jpg)
+
+**62.6% found the programme through social media, yet almost nothing about it was published anywhere durable.** That gap is why this repository exists.
+
+![How they heard about it](images/data-how-they-heard.jpg)
+
 ## The constraints that shaped it
 
 These were not preferences. They were the actual conditions.
